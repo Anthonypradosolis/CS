@@ -8,6 +8,7 @@
 <body>
     <div class="container">
         <header>
+            <th:block th:replace="fragments/header.html :: menu"></th:block>
             <h1>⚽ Chelsea Football Club</h1>
             <p class="subtitle">The Pride of London • Fundado en 1905</p>
             <p th:text="${fechaActual}"></p>
